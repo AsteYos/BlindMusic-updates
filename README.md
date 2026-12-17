@@ -17,7 +17,7 @@ Blind Music est actuellement en développement. Les fonctionnalités et priorit�
 
 ## 💡 Suggestions et retours
 
-Tu peux ouvrir une *Issue* sur ce dépôt public pour proposer une idée ou signaler un problème. Évite d’y publier des informations personnelles ou sensibles.
+Tu peux ouvrir une [*Issue*](https://github.com/AsteYos/BlindMusic-updates/issues) sur ce dépôt pour proposer une idée ou signaler un problème. Évite d’y publier des informations personnelles ou sensibles.
 
 ## 🔒 Code source
 
