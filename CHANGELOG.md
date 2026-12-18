@@ -4,6 +4,10 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [1.6] — Ergonomie 
+* Menu prévu pour mobile afin de rendre le site plus pratique
+* Changements d'interface afin de rendre le tout plus esthétique et ergonomique sans modification majeure.
+
 ## [1.6] — Statistiques globales & Confort de jeu
 
 * Nouvel onglet **« Mes stats »**, accessible depuis l'accueil et la fin de manche (sauvegardé dans ton navigateur, sans création de compte) :
