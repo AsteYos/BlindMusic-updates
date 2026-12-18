@@ -4,6 +4,14 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [1.3] — Tolérance sur les réponses (Scoring & Titres)
+* Diminutifs d'artistes courants : reconnaissance d'abréviations d'usage (ex. Tiako pour Tiakola, Red Hot ou RHCP pour Red Hot Chili Peppers, B2O pour Booba, K2A* pour Kaaris...) avec 2 règles de sécurité :
+  * Pas de surnoms niches ni d'abréviations d'une seule lettre (pas de « H », « J »).
+  * Validé uniquement si aucun autre artiste de la manche ou de la playlist ne porte ce nom.
+* Souplesse sur les titres :
+  * Suppression des préfixes de morceaux (ex. `CP#04 - `, `01. `, `Acte I : `).
+  * Normalisation automatique des caractères stylisés ou diacritiques complexes.
+
 ## [1.21] — Correctif
 Leger correctif pour une animation plus fluide sur le flou de la pochette de l'album.
 
