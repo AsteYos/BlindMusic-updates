@@ -4,14 +4,24 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [1.2] — Gameplay & Expérience en jeu
+* Pochette d'album progressive au centre :
+  * Remplace le vinyle par la pochette réelle du morceau.
+  * Démarre très fortement floutée et se défloute très légèrement avec le chrono sans jamais devenir nette  pour offrir un micro-indice aux connaisseurs.
+  * Repli sur le vinyle animé si aucune pochette n'est fournie.
+* Raccourci clavier : touche Flèche droite pour passer instantanément au morceau suivant.
+* Paliers de points revus (règle des 25 % / 50 % / 100 %) :
+   3 points jusqu'à 25% de temps, 2 points jusqu'à 50% et 1 point jusqu'à la fin.
+* Optimisation mobile pour clavier virtuel : mise en page compacte pour conserver le champ et les cases visibles sans défilement sur smartphone et correcteur/majuscules automatiques désactivés.
+
 ## [1.1] — Refonte complète des styles musicaux
 * Nettoyage des genres peu joués (suppression de Punk, Indie, Country, Eurovision, Jazz/Blues...).
 * Création des nouvelles catégories populaires avec des playlists éditoriales Deezer riches et testées :
-   Rap français* : Rap fr actuel, Années 2010, Old School (90-2000), Drill fr.
-   Rap US* : Rap US actuel, Rap US Old School (East/West Coast).
-   Pop & Variété* : Pop française actuelle, Variété / Chanson intemporelle.
-   Soirée & Tendances* : Classiques de soirée / Tubes festifs, TikTok / Hits viraux, Tubes de l'été.
-   Culture pop & Écrans* : Musiques de films cultes, Génériques TV & Anime, Comédies musicales.
+   * Rap français : Rap fr actuel, Années 2010, Old School (90-2000), Drill fr.
+   * Rap US : Rap US actuel, Rap US Old School (East/West Coast).
+   * Pop & Variété : Pop française actuelle, Variété / Chanson intemporelle.
+   * Soirée & Tendances : Classiques de soirée / Tubes festifs, TikTok / Hits viraux, Tubes de l'été.
+   * Culture pop & Écrans : Musiques de films cultes, Génériques TV & Anime, Comédies musicales.
    Ambiances & Rétro* : R&B français des années 2000, Raï & Raï'n'B, Boys bands & Girls groups, Slows & Love songs.
 
 ## [1.0] — Première version
