@@ -4,6 +4,13 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [1.4] —Dropzone universelle de fichiers & Guide complet
+* Boîte de dépôt universelle :
+   Fichiers audio locaux (`.mp3`, `.wav`, `.m4a`, `.ogg`)* : lecture 100 % autonome dans le navigateur, démarrage automatique de l'extrait à 30 % de la durée du morceau (pour éviter les intros silencieuses), extraction des tags ID3 (artiste, titre, pochette) ou découpage souple du nom de fichier (`Artiste - Titre`).
+   Fichiers listes (`.csv`, `.xlsx`, `.xls`, `.txt`, `.m3u` / `.m3u8`)* : recherche progressive sur Deezer par petits paquets (pour éviter un rate-limit) avec jauge de chargement.
+* Guide d'aide complet : pages explicatives avec tutoriels pas-à-pas pour chaque format et pour exporter sa musique depuis n'importe quelle plateforme vers un fichier.
+
+
 ## [1.3] — Tolérance sur les réponses (Scoring & Titres)
 * Diminutifs d'artistes courants : reconnaissance d'abréviations d'usage (ex. Tiako pour Tiakola, Red Hot ou RHCP pour Red Hot Chili Peppers, B2O pour Booba, K2A* pour Kaaris...) avec 2 règles de sécurité :
   * Pas de surnoms niches ni d'abréviations d'une seule lettre (pas de « H », « J »).
