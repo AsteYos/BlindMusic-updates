@@ -1,4 +1,4 @@
-# Feuille de route Blind Music
+# Feuille de route BlindMusic
 
 Cette feuille de route présente les pistes de développement. Les éléments ne sont pas des engagements de date et évoluerons sans doutes.
 
@@ -23,18 +23,6 @@ Cette feuille de route présente les pistes de développement. Les éléments ne
 * Souplesse sur les titres :
   * Suppression des préfixes de morceaux (ex. `CP#04 - `, `01. `, `Acte I : `).
   * Normalisation automatique des caractères stylisés ou diacritiques complexes.
-
-    
-
-- [ ] Gameplay & Expérience en jeu
-* Pochette d'album progressive au centre :
-  * Remplace le vinyle par la pochette réelle du morceau.
-  * Démarre très fortement floutée et se défloute très légèrement avec le chrono sans jamais devenir nette  pour offrir un micro-indice aux connaisseurs.
-  * Repli sur le vinyle animé si aucune pochette n'est fournie.
-* Raccourci clavier : touche Flèche droite pour passer instantanément au morceau suivant.
-* Paliers de points revus (règle des 25 % / 50 % / 100 %) :
-   3 points jusqu'à 25% de temps, 2 points jusqu'à 50% et 1 point jusqu'à la fin.
-* Optimisation mobile pour clavier virtuel : mise en page compacte pour conserver le champ et les cases visibles sans défilement sur smartphone et correcteur et majuscule automatiques désactivés.
 
 
 
