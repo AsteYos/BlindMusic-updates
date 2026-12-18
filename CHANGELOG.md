@@ -4,6 +4,17 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [1.6] — Statistiques globales & Confort de jeu
+
+* Nouvel onglet **« Mes stats »**, accessible depuis l'accueil et la fin de manche (sauvegardé dans ton navigateur, sans création de compte) :
+  * **Vue d'ensemble** : parties terminées, nombre total d'extraits joués et temps moyen global pour trouver un morceau complet.
+  * **Meilleurs scores par format** : records suivis séparément sur 30 (5 extraits), 60 (10 extraits) et 90 (15 extraits).
+  * **Réflexe record** : ton meilleur temps sur un extrait trouvé en entier, avec son titre, son artiste et ses collaborateurs s'il y en a .
+  * **Top 3 — Artistes reconnus & Bêtes noires** : classements établis dès 3 passages sur un même artiste (principal ou invité, comptabilisé dès qu'il est lui-même trouvé).
+  * **Réinitialisation protégée** : double confirmation et message d'avertissement pour éviter d'effacer son historique par erreur.
+* **Navigation plus fluide** :
+  * Les manches quittées en cours de route ne sont pas comptées dans les stats et ne déclenchent pas de nouveau tirage si tu relances la partie juste après.
+
 ## [1.5] — Règles anti-répétition & Variété des morceaux
 * Anti-doublons strict : clé unique normalisée (Artiste + Titre) pour qu'aucun son ne passe deux fois dans une même manche.
 * Variété interne : tirage favorisant des artistes et des albums tous différents au sein d'une même manche (une sélection monothématique reste possible).
