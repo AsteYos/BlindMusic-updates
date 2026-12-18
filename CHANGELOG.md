@@ -4,7 +4,17 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
-## [1.4] —Dropzone universelle de fichiers & Guide complet
+## [1.5] — Règles anti-répétition & Variété des morceaux
+* Anti-doublons strict : clé unique normalisée (Artiste + Titre) pour qu'aucun son ne passe deux fois dans une même manche.
+* Variété interne : tirage favorisant des artistes et des albums tous différents au sein d'une même manche (une sélection monothématique reste possible).
+* Au clic sur « Rejouer » :
+  * Mémorisation des morceaux joués lors des manches précédentes pour ne pas les reproposer.
+  * Réinitialisation de la variété artistes/albums (un artiste/album de la manche 1 peut revenir en manche 2).
+* Contrôle du volume minimum : si une playlist compte moins de titres que le nombre demandé (5, 10 ou 15), le lancement est bloqué.
+
+
+
+## [1.4] — Dropzone universelle de fichiers & Guide complet
 * Boîte de dépôt universelle :
    Fichiers audio locaux (`.mp3`, `.wav`, `.m4a`, `.ogg`)* : lecture 100 % autonome dans le navigateur, démarrage automatique de l'extrait à 30 % de la durée du morceau (pour éviter les intros silencieuses), extraction des tags ID3 (artiste, titre, pochette) ou découpage souple du nom de fichier (`Artiste - Titre`).
    Fichiers listes (`.csv`, `.xlsx`, `.xls`, `.txt`, `.m3u` / `.m3u8`)* : recherche progressive sur Deezer par petits paquets (pour éviter un rate-limit) avec jauge de chargement.
