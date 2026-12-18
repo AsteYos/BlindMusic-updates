@@ -16,15 +16,6 @@ Cette feuille de route présente les pistes de développement. Les éléments ne
 
 
 
-- [ ] Règles anti-répétition & Variété des morceaux
-* Anti-doublons strict : clé unique normalisée (Artiste + Titre) pour qu'aucun son ne passe deux fois dans une même manche.
-* Variété interne : tirage favorisant des artistes et des albums tous différents au sein d'une même manche (une sélection monothématique reste possible).
-* Au clic sur « Rejouer » :
-  * Mémorisation des morceaux joués lors des manches précédentes pour ne pas les reproposer.
-  * Réinitialisation de la variété artistes/albums (un artiste/album de la manche 1 peut revenir en manche 2).
-* Contrôle du volume minimum : si une playlist compte moins de titres que le nombre demandé (5, 10 ou 15), le lancement est bloqué.
-
-
 ## Mis de côté pour plus tard
 
 - [ ] Spotify
