@@ -4,6 +4,9 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [1.21] — Correctif
+Leger correctif pour une animation plus fluide sur le flou de la pochette de l'album.
+
 ## [1.2] — Gameplay & Expérience en jeu
 * Pochette d'album progressive au centre :
   * Remplace le vinyle par la pochette réelle du morceau.
