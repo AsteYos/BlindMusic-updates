@@ -4,18 +4,6 @@ Cette feuille de route présente les pistes de développement. Les éléments ne
 
 ## Prévu prochainement
 
-- [ ] Refonte complète des styles musicaux
-* Nettoyage des genres peu joués (suppression de Punk, Indie, Country, Eurovision, Jazz/Blues...).
-* Création des nouvelles catégories populaires avec des playlists éditoriales Deezer riches et testées :
-   Rap français* : Rap fr actuel, Années 2010, Old School (90-2000), Drill fr.
-   Rap US* : Rap US actuel, Rap US Old School (East/West Coast).
-   Pop & Variété* : Pop française actuelle, Variété / Chanson intemporelle.
-   Soirée & Tendances* : Classiques de soirée / Tubes festifs, TikTok / Hits viraux, Tubes de l'été.
-   Culture pop & Écrans* : Musiques de films & Séries cultes, Génériques TV & Anime, Comédies musicales.
-   Ambiances & Rétro* : R&B français des années 2000, Raï & Raï'n'B, Boys bands & Girls groups, Slows & Love songs.
-
-
-
 - [ ] Fiabilité des métadonnées & Featurings
 * Garantie des featurings : fiabilisation des requêtes de détails sur Deezer avec temporisation et relance automatique pour ne plus jamais rater les invités.
 * Détection automatique des entités et émissions collectives :
