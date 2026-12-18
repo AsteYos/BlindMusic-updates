@@ -4,7 +4,7 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
-## [1.6] — Ergonomie 
+## [1.61] — Ergonomie 
 * Menu prévu pour mobile afin de rendre le site plus pratique
 * Changements d'interface afin de rendre le tout plus esthétique et ergonomique sans modification majeure.
 
