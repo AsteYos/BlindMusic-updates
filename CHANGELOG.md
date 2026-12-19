@@ -4,6 +4,32 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [2.0] — Parties privées multijoueur
+
+BlindMusic passe en multijoueur en direct ! Affronte tes amis sur les mêmes extraits, en temps réel et sans création de compte.
+
+## Nouveautés principales
+
+- **Salons privés jusqu'à 10 joueurs** : crée un salon protégé par un code unique à 5 caractères et partage-le (code ou lien direct) pour inviter tes amis.
+- **Accès rapide depuis l'accueil** :
+  - Nouveau bouton **« Rejoindre une partie »** en haut du site.
+  - Double lancement dans la barre du bas : **« Jouer seul »** ou **« Jouer avec des amis »** avec les mêmes réglages (styles, lien Deezer ou liste importée CSV/XLSX/TXT/M3U, `5 / 10 / 15` extraits et `10 / 20 / 30` s).
+- **Pseudo mémorisé sans compte** : demandé uniquement au moment de créer ou rejoindre une partie et modifiable à tout moment depuis **« Mes stats »**.
+- **Parties en direct synchronisées** : salle d'attente avec liste des joueurs, compte à rebours synchronisé, progression commune manche par manche, pochette floutée progressive et classement final.
+- **Rejouer ensemble** : à la fin d'une partie, l'hôte peut relancer tout le groupe d'un clic dans le même salon (même code, mêmes joueurs, scores remis à zéro et nouveaux extraits tirés de la même sélection).
+- **Intégration à « Mes stats »** : les parties privées terminées sont comptabilisées automatiquement dans tes statistiques personnelles.
+
+## Sécurité & fiabilité
+
+- **Protection transparente sans compte** : authentification anonyme invisible garantissant que seul l'hôte peut lancer, avancer ou relancer la partie, et que chaque joueur ne peut modifier que son propre score.
+- **Anti-triche sur les réponses** : les titres, artistes et featurings ne sont plus exposés dans le salon avant la fin de la manche.
+- **Règles identiques au mode solo** : validation stricte du nombre d'extraits (`5`, `10` ou `15`), de la durée (`10`, `20` ou `30` s) et de la taille des playlists.
+- **Aucune donnée personnelle collectée** : uniquement un pseudo local et un code de salon privé non listable.
+
+## Notes
+- Les fichiers audio locaux restent réservés au mode solo.
+- Les statistiques et le pseudo restent stockés localement dans le navigateur.
+
 ## [1.61] — Ergonomie 
 * Menu prévu pour mobile afin de rendre le site plus pratique
 * Changements d'interface afin de rendre le tout plus esthétique et ergonomique sans modification majeure.
