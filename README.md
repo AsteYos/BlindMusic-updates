@@ -10,7 +10,7 @@
 
 
 
-**Blind Music** est un blind test musical en solo : lance un extrait, retrouve le morceau et l’artiste, et teste tes connaissances musicales.
+**Blind Music** est un blind test musical en solo et multijoueur (parties privées) : lance un extrait, retrouve le morceau et l’artiste, et teste tes connaissances musicales.
 
  `Projet indépendant en évolution. Le code source du projet principal reste privé.`
 
