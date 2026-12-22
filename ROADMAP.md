@@ -4,15 +4,13 @@ Cette feuille de route présente les pistes de développement. Les éléments ne
 
 ## Prévu prochainement
 
-- [ ] Fiabilité des métadonnées & Featurings
-* Garantie des featurings : fiabilisation des requêtes de détails sur Deezer avec temporisation et relance automatique pour ne plus jamais rater les invités.
-* Détection automatique des entités et émissions collectives :
-   Événements & créateurs : GP Explorer, ZEvent, Eleven All Stars*...
-   Médias & émissions rap : Booska-P, Nouvelle École, Rentre dans le Cercle, Grünt, Raplume, High & Fines Herbes*...
-   Sessions live : A COLORS SHOW, Cercle, Tiny Desk*...
-   Projets de marques : Red Bull Rap Jeu, Coke Studio*...
-  * Promotion des vrais artistes : l'entité chapeau est ignorée, le vrai rappeur/chanteur (ex. La Mano 1.9, Theodort, SCH, JKSN...) est automatiquement promu artiste principal et rapporte le point plein.
-  * Nettoyage des titres : suppression des mentions parasites (ex. `- A COLORS SHOW`, `- Nouvelle École`).
+- [ ] Nouveaux modes de jeu en parties privées :
+* Duel 1v1 : Un mode de jeu conçu pour 2 joueurs dans un face-à-face indiquant le score (de la manche) de chacun en direct. Chaque stats de chacune manches sont retenues pour créer trois classements finaux sur l'ensemble des manches selon 3 critères :
+  - Nombre de manches gagnées
+  - Nombre de points total
+  - Nombre de sons trouvés total
+
+* Mode Équipes : Jusqu’à 10 joueurs répartis en 2 équipes (Équipe Bleu contre Équipe Orange). Chacun peut choisir son camp dans le salon pour créer les équipes de votre choix. Les points de chacun s’additionnent pour son équipe avec un podium final indiquant le score de chaque équipes et les stats individuelles de chacun.
 
 
 
