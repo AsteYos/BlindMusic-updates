@@ -31,6 +31,7 @@ jobs:
           import re
           import json
           import urllib.request
+          import urllib.error
           import subprocess
           from pathlib import Path
 
@@ -62,8 +63,11 @@ jobs:
           )
 
           old_versions = set(
-              re.findall(r"^## \[(\d+(?:\.\d+)*)\]",
-                         old, re.MULTILINE)
+              re.findall(
+                  r"^## \[(\d+(?:\.\d+)*)\]",
+                  old,
+                  re.MULTILINE
+              )
           )
 
           headings = list(heading.finditer(new))
@@ -108,11 +112,21 @@ jobs:
                   method="POST"
               )
 
-              with urllib.request.urlopen(request) as response:
-                  print(f"Version {version} publiée : {response.status}")
+              try:
+                  with urllib.request.urlopen(request) as response:
+                      print(f"Version {version} publiée : {response.status}")
+
+              except urllib.error.HTTPError as e:
+                  print("Erreur Discord :", e.code)
+                  print(
+                      "Détail de Discord :",
+                      e.read().decode("utf-8", errors="replace")
+                  )
+                  raise
 
               published += 1
 
           if published == 0:
               print("Aucune nouvelle version détectée.")
+
           PY
