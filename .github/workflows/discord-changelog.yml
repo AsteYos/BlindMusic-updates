@@ -1,0 +1,118 @@
+
+name: Discord Changelog Notifications
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - CHANGELOG.md
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Detect and publish new versions
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          python - <<'PY'
+          import os
+          import re
+          import json
+          import urllib.request
+          import subprocess
+          from pathlib import Path
+
+          before = os.environ["BEFORE_SHA"]
+
+          if not before or set(before) == {"0"}:
+              print("Initial push: no notification.")
+              raise SystemExit(0)
+
+          try:
+              old = subprocess.check_output(
+                  ["git", "show", f"{before}:CHANGELOG.md"],
+                  text=True
+              )
+          except subprocess.CalledProcessError:
+              old = ""
+
+          new = Path("CHANGELOG.md").read_text(encoding="utf-8")
+          webhook = os.environ["DISCORD_WEBHOOK_URL"]
+
+          heading = re.compile(
+              r"^## \[(\d+(?:\.\d+)*)\] — (.+)$",
+              re.MULTILINE
+          )
+
+          boundary = re.compile(
+              r"^## \[(?:\d+(?:\.\d+)*|À venir)\]",
+              re.MULTILINE
+          )
+
+          old_versions = set(
+              re.findall(r"^## \[(\d+(?:\.\d+)*)\]",
+                         old, re.MULTILINE)
+          )
+
+          headings = list(heading.finditer(new))
+          published = 0
+
+          for item in headings:
+              version, title = item.groups()
+
+              if version in old_versions:
+                  continue
+
+              end = len(new)
+              next_section = boundary.search(new, item.end())
+
+              if next_section:
+                  end = next_section.start()
+
+              description = new[item.end():end].strip()
+
+              if len(description) > 4000:
+                  description = description[:3990] + "\n..."
+
+              embed = {
+                  "title": f"BlindMusic {version} — {title}",
+                  "description": description or "Nouvelle version disponible !",
+                  "url": "https://github.com/AsteYos/BlindMusic-updates/blob/main/CHANGELOG.md",
+                  "color": 12637255,
+                  "footer": {
+                      "text": "BlindMusic • Historique des mises à jour"
+                  }
+              }
+
+              payload = {
+                  "embeds": [embed],
+                  "allowed_mentions": {"parse": []}
+              }
+
+              request = urllib.request.Request(
+                  webhook,
+                  data=json.dumps(payload).encode("utf-8"),
+                  headers={"Content-Type": "application/json"},
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(request) as response:
+                  print(f"Version {version} publiée : {response.status}")
+
+              published += 1
+
+          if published == 0:
+              print("Aucune nouvelle version détectée.")
+          PY
