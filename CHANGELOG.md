@@ -4,6 +4,9 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
+## [2.9] — Test de notification
+test
+
 ## [2.8] — Test de notification
 test
 
