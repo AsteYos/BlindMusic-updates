@@ -4,9 +4,6 @@ Les changements importants de Blind Music seront ajoutés ici au fil du dévelop
 
 ## [À venir] — Prochaine version
 
-## [2.7] — Test de notification
-test
-
 ## [2.6] — Mode Défi collectif
 
 * **Nouveau mode par équipes** (de 2 à 10 joueurs) : répartition entièrement libre jusqu'à 5 équipes, sans équilibrage imposé.
