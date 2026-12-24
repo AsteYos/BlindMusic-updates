@@ -2,15 +2,15 @@
 
 <img src="Logo/Logo BlindMusic.png" width="150" alt="Logo BlindMusic">
 
-# Blind Music
+# BlindMusic
 
 ### Le blind test musical nouvelle génération
 
-[🎧 Lancer Blind Music](https://blindmusic.lovable.app/)
+[🎧 Lancer BlindMusic](https://blindmusic.lovable.app/)
 
 
 
-**Blind Music** est un blind test musical en solo et multijoueur (parties privées) : lance un extrait, retrouve le morceau et l’artiste, et teste tes connaissances musicales.
+**BlindMusic** est un blind test musical en solo et multijoueur (parties privées) : lance un extrait, retrouve le morceau et l’artiste, et teste tes connaissances musicales.
 
  `Projet indépendant en évolution. Le code source du projet principal reste privé.`
 
