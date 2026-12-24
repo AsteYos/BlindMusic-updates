@@ -29,9 +29,6 @@ jobs:
           python - <<'PY'
           import os
           import re
-          import json
-          import urllib.request
-          import urllib.error
           import subprocess
           from pathlib import Path
 
@@ -50,7 +47,6 @@ jobs:
               old = ""
 
           new = Path("CHANGELOG.md").read_text(encoding="utf-8")
-          webhook = os.environ["DISCORD_WEBHOOK_URL"]
 
           heading = re.compile(
               r"^## \[(\d+(?:\.\d+)*)\] — (.+)$",
@@ -90,40 +86,62 @@ jobs:
               if len(description) > 4000:
                   description = description[:3990] + "\n..."
 
-              embed = {
-                  "title": f"BlindMusic {version} — {title}",
-                  "description": description or "Nouvelle version disponible !",
-                  "url": "https://github.com/AsteYos/BlindMusic-updates/blob/main/CHANGELOG.md",
-                  "color": 12637255,
-                  "footer": {
-                      "text": "BlindMusic • Historique des mises à jour"
-                  }
-              }
+              title_text = f"BlindMusic {version} — {title}"
+
+              if len(title_text) > 256:
+                  title_text = title_text[:253] + "..."
+
+              description = description or "Nouvelle version disponible !"
 
               payload = {
-                  "embeds": [embed],
+                  "embeds": [{
+                      "title": title_text,
+                      "description": description,
+                      "url": "https://github.com/AsteYos/BlindMusic-updates/blob/main/CHANGELOG.md",
+                      "color": 12637255,
+                      "footer": {
+                          "text": "BlindMusic • Historique des mises à jour"
+                      }
+                  }],
                   "allowed_mentions": {"parse": []}
               }
 
-              request = urllib.request.Request(
-                  webhook,
-                  data=json.dumps(payload).encode("utf-8"),
-                  headers={"Content-Type": "application/json"},
-                  method="POST"
+              import json
+              with open("discord-payload.json", "w", encoding="utf-8") as f:
+                  json.dump(payload, f, ensure_ascii=False)
+
+              import subprocess
+
+              result = subprocess.run(
+                  [
+                      "curl",
+                      "--silent",
+                      "--show-error",
+                      "--output", "discord-response.txt",
+                      "--write-out", "%{http_code}",
+                      "--request", "POST",
+                      "--header", "Content-Type: application/json",
+                      "--data-binary", "@discord-payload.json",
+                      os.environ["DISCORD_WEBHOOK_URL"]
+                  ],
+                  capture_output=True,
+                  text=True
               )
 
-              try:
-                  with urllib.request.urlopen(request) as response:
-                      print(f"Version {version} publiée : {response.status}")
+              status = result.stdout.strip()
 
-              except urllib.error.HTTPError as e:
-                  print("Erreur Discord :", e.code)
-                  print(
-                      "Détail de Discord :",
-                      e.read().decode("utf-8", errors="replace")
-                  )
-                  raise
+              if result.returncode != 0:
+                  print("Erreur curl :", result.stderr)
+                  raise SystemExit(result.returncode)
 
+              print("Réponse HTTP Discord :", status)
+
+              if status not in ("200", "204"):
+                  with open("discord-response.txt", encoding="utf-8") as f:
+                      print("Détail de Discord :", f.read())
+                  raise SystemExit(1)
+
+              print(f"Version {version} publiée avec succès.")
               published += 1
 
           if published == 0:
